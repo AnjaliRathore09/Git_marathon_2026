@@ -9,6 +9,8 @@ Our aim is to help students contribute to real-world projects while learning and
 ---
 
 ## About This Repository
+## Being edited by Anjali
+
 This repository was created specifically to **support open-source participation among college students**.  
 The issues listed here will range in difficulty — from **beginner-friendly** to **advanced-level** — ensuring everyone has a fair opportunity to contribute.
 
